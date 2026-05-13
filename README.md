@@ -71,11 +71,30 @@ Includes prebuilt sample transcript buttons for fast testing and demonstrations.
 
 ---
 
+# Complete Tech Stack Used
+
+* React.js
+* Tailwind CSS
+* Axios
+* Vite
+* Node.js
+* Express.js
+* REST APIs
+* Ollama
+* Llama 3.2
+* Prompt Engineering
+* JSON Structured Output
+* JavaScript (ES6)
+* npm
+* Git
+* GitHub
+* VS Code
+
 # Tech Stack
 
 ## Frontend
 
-* React
+* React.js
 * Tailwind CSS
 * Axios
 * Vite
@@ -85,13 +104,23 @@ Includes prebuilt sample transcript buttons for fast testing and demonstrations.
 * Node.js
 * Express.js
 * CORS
+* REST API Architecture
 
 ## AI/LLM
 
 * Ollama
 * Llama 3.2
+* Prompt Engineering
+* JSON Structured Output
 
 ---
+
+## Additional Tools & Libraries
+
+* JavaScript (ES6)
+* npm
+* Git & GitHub
+* VS Code
 
 # Project Structure
 
